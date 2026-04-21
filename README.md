@@ -86,5 +86,5 @@ Analyze key financial performance indicators (KPIs) for an early-stage startup t
 ## 🧑‍💻 Prepared By
 
 **M Chethan**  
-Internship Project – *Financial KPI Analysis for Startups*  
-📅 Date: 19-05-2025
+
+
